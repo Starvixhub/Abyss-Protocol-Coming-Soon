@@ -1,9 +1,3 @@
-/*
- * ABYSS PROTOCOL // COMING SOON
- * Copyright (c) 2026 Sina Rezaei
- * Licensed under the MIT License. See LICENSE.
- */
-
 const canvas = document.getElementById("ocean");
 const ctx = canvas.getContext("2d");
 const abyss = document.getElementById("abyss");
