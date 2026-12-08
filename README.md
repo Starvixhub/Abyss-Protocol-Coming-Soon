@@ -38,10 +38,6 @@ A cinematic deep-ocean interface and interactive teaser featuring a mysterious u
 - **Web Audio API** — Procedural sonar audio generation
 - **Google Fonts** — IBM Plex Mono and Barlow Condensed
 
-## 📸 Preview
-
-The project features a cinematic underwater research interface with animated environmental elements, sonar visualization, and a futuristic scientific HUD.
-
 ## 📁 Project Structure
 
 ```text
@@ -72,16 +68,6 @@ git clone https://github.com/Starvixhub/Abyss-Protocol-Coming-Soon.git
 Open `index.html` in your browser to explore the experience.
 
 The project can also be deployed using GitHub Pages.
-
-## 🚧 Project Status
-
-**COMING SOON**
-
-This repository contains the public-facing interactive teaser for Abyss Protocol.
-
-The current experience focuses on atmosphere, interface design, environmental animation, and interactive visual storytelling.
-
-The underlying Abyss Protocol project has not been publicly revealed.
 
 ## 🌐 Live Demo
 
