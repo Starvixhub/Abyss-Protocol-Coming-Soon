@@ -83,9 +83,9 @@ See [`LICENSE`](LICENSE) for details.
 
 ---
 
-## Author
+## Design & Development
 
-**StarvixHub**
+**StarvixHub** | **StarvixDev**
 
 Designed & Developed by **Sina Rezaei**.
 
